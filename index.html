@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#cf1736",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#12080a",
+                        "surface-dark": "#211114",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full bg-background-dark/95 backdrop-blur-md border-b border-solid border-[#47242a]">
+<div class="max-w-[1200px] mx-auto px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-4xl">restaurant</span>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em] uppercase">Carnicería Premium</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-white/80 hover:text-white text-sm font-medium transition-colors" href="#cortes">Cortes</a>
+<a class="text-white/80 hover:text-white text-sm font-medium transition-colors" href="#proceso">Proceso</a>
+<a class="text-white/80 hover:text-white text-sm font-medium transition-colors" href="#nosotros">Nosotros</a>
+<a class="text-white/80 hover:text-white text-sm font-medium transition-colors" href="#contacto">Contacto</a>
+</nav>
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-lg h-10 px-5 bg-primary hover:bg-primary/90 text-white text-sm font-bold transition-all transform hover:scale-105">
+<span class="truncate">WhatsApp</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="relative">
+<div class="max-w-[1200px] mx-auto px-6 py-12 @container">
+<div class="flex flex-col gap-8 @[864px]:flex-row @[864px]:items-center">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl shadow-2xl border border-white/10 @[864px]:w-1/2" data-alt="Raw marbled wagyu beef steak on dark background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA7jM29cwvMwV9CCF5G-C6TCBYEvFsb5wC1s4snpKWdLf33Qi07DIxKJ8kNjVIUMOXzGmEMxRp7s950STgx01CpZvVBfA7DOVSX3Y-eKl4vJdyQHbQJDbTE4vhqbaf8Tbe_LM7eV9cCZHFIsrkb6hH3Kyi4rolAVBsoruK_GPCaQgyCOghtjtcbFwxVc-akNmXVCyud2dIc1QdPwQLip7TYau2pbeIRuaiI5eJxghL-kzKDx5qeo1gMjlQKdGgVNdlh5xEeamHKm8h7");'>
+</div>
+<div class="flex flex-col gap-8 @[864px]:w-1/2">
+<div class="flex flex-col gap-4">
+<h1 class="text-white text-5xl font-black leading-[1.1] tracking-tight @[480px]:text-6xl">
+                                    Cortes premium para <span class="text-primary italic">paladares exigentes</span>
+</h1>
+<p class="text-white/70 text-lg leading-relaxed max-w-[500px]">
+                                    Descubre la excelencia culinaria con nuestra selección de carne de autor marmoleada y madurada a la perfección por nuestros maestros artesanos.
+                                </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="flex min-w-[200px] cursor-pointer items-center justify-center rounded-lg h-14 px-8 bg-primary text-white text-base font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
+                                    Cotiza por WhatsApp
+                                </button>
+<button class="flex min-w-[200px] cursor-pointer items-center justify-center rounded-lg h-14 px-8 border border-white/20 text-white text-base font-bold hover:bg-white/10 transition-all">
+                                    Ver Catálogo
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 bg-surface-dark/30" id="cortes">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="flex justify-between items-end mb-10">
+<div>
+<span class="text-primary font-bold uppercase tracking-widest text-sm">Nuestra Selección</span>
+<h2 class="text-white text-4xl font-bold leading-tight mt-2">Cortes de Autor</h2>
+</div>
+<a class="text-primary font-medium hover:underline flex items-center gap-2" href="#">
+                            Ver todos los cortes <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+<!-- Card 1 -->
+<div class="group flex flex-col gap-4 p-4 rounded-xl bg-surface-dark border border-white/5 hover:border-primary/50 transition-all duration-300">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden" data-alt="Premium Rib Eye steak with intense marbling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkO8CbtP7F7-McwIK9I58Nv7dDfdN6hQk-SBBjtuybd2IeXSISWRGgexdQKDOUm6H17eitJFrMLlFEoXik9CbZleS54pd7ui8NkWvnrhN61J0JCOrseQSKVOiwknRkSwMIujd5EBkvK2TFRmUFdDRtGDP19W14l9j9TysRifEiAI2xKU4qcbXLnIbE9ZxeR0lqgcewNlnyBCXdWo0OCdZTE7gQL8QpWSAaJkp04QFYlvzvxDKN8Aer5JShnIgKPWMK8qeDL2ayhvat");'>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold">Rib Eye</h3>
+<p class="text-primary/70 text-sm font-medium uppercase tracking-tighter">Marmoleado AAA</p>
+<p class="text-white/50 text-xs mt-2 line-clamp-2">Textura suave y sabor intenso gracias a su grasa infiltrada.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col gap-4 p-4 rounded-xl bg-surface-dark border border-white/5 hover:border-primary/50 transition-all duration-300">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden" data-alt="Tomahawk steak with long bone" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC3YGWZGcO4DE96W2rTl0hhsqzt9y0VF0XT--wyuCOirZMjws3htpK3KV-1wqGjpbPYTxDOt7n-8dwtHQONFzuCz-UKkV713T9BAFl2y0FouTovKIh1VIaTvlOk-c4kTg1a4EbAcGBqFs95EUSV2QKZZLgBqH1EQKmj6PGcxpwLEHJVZ0zF7URr10Qg-mxBFrJqRUF8fALKyKQFQlC1V9dz54mQ2rrcrjYq0UF4a7ip05SqVJXnX2G2w3vs5_Ten0zAFVErl9hrYHlM");'>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold">Tomahawk</h3>
+<p class="text-primary/70 text-sm font-medium uppercase tracking-tighter">El rey de la parrilla</p>
+<p class="text-white/50 text-xs mt-2 line-clamp-2">Impactante presentación con hueso largo para un sabor superior.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col gap-4 p-4 rounded-xl bg-surface-dark border border-white/5 hover:border-primary/50 transition-all duration-300">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden" data-alt="New York Strip steak" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBdeDoXWsE1DsiJI8F-sI2lgY3bG3_Ku5qcjH7JrWY-Vgf6DkFWSreTYpkjq8ZgcJAQnMdNfgPus0nJYFhmSJSlDYX-cbA6yQJDOm9UCInFZX05h0b9MiDXpIwRRrkePoTFNMYAyZLuuZR6hB71l7SbAVyluqlJ2Q6NfHO-bB3dcit_1XivtV5cRlh5pMfYiWC_r7VykfLPYqTG2aVuMFFjXcgLmZ6jV375cbzSxAgQJHar1TmEYR6Xu1ko2CKjqEqmLqsM_l7FfoJt");'>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold">New York</h3>
+<p class="text-primary/70 text-sm font-medium uppercase tracking-tighter">Corte Clásico</p>
+<p class="text-white/50 text-xs mt-2 line-clamp-2">Equilibrio perfecto entre firmeza y jugosidad incomparable.</p>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group flex flex-col gap-4 p-4 rounded-xl bg-surface-dark border border-white/5 hover:border-primary/50 transition-all duration-300">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden" data-alt="Mexican Arrachera marinated" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkqoITVNwHiVJtM-qs58sjNkH92yRM_814oS5hlCG1Jj823j3kPoTckuzWVPAl-zY4InsfH9RW63T91QcuNvWuZbYZQAwfRU4XfcMN2O6HQcHhxhamI_XH7jMiYSz078fazgMeglVVLznw5x9sV64goTRkplnoHFpcCpKY95eLoZEwPOJuHCcQokT8sVTMVC9obQW-yeoh1WG-Zc9kvfRNvAIDMSVG2HumvUedQCxXHPmajQxPUECMPl2L3UzM7b1eLufK85ESicNY");'>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold">Arrachera</h3>
+<p class="text-primary/70 text-sm font-medium uppercase tracking-tighter">Textura y Sabor</p>
+<p class="text-white/50 text-xs mt-2 line-clamp-2">Suavizada artesanalmente para una experiencia tierna en cada bocado.</p>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group flex flex-col gap-4 p-4 rounded-xl bg-surface-dark border border-white/5 hover:border-primary/50 transition-all duration-300">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg overflow-hidden" data-alt="Brazilian Picanha cut" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCA9ij5JCjp6eyKx-DO0D7LfiecL7bzSbnrVkWsXun_GxE5zwZ7QjDP1DRVhzfcNPlhiy53utiso7SVYG27068PFSpd552cMwtyqr1gr6MtZDregqiCJrRf5vS6r_rqO41As-e54VSAC_3EyXLoD8bNwiT-ulydVf8C9k4q7mD5_GhBkS6BKLnETYRaCmQ6OeovY-NtDmFJo3C3ksiMULF_-dtZILIeaNvWXa7u4vjZls58xmpdlV9deuCWmdrN1tNiZoNI4bvUIcoG");'>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold">Picaña</h3>
+<p class="text-primary/70 text-sm font-medium uppercase tracking-tighter">Tradición Brasileña</p>
+<p class="text-white/50 text-xs mt-2 line-clamp-2">Capa de grasa generosa que se funde al asar, brindando jugosidad extrema.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20" id="proceso">
+<div class="max-w-[1200px] mx-auto px-6 @container">
+<div class="flex flex-col gap-12">
+<div class="text-center max-w-3xl mx-auto flex flex-col gap-4">
+<h2 class="text-white text-4xl font-black @[480px]:text-5xl">Excelencia en cada detalle</h2>
+<p class="text-white/60 text-lg">Garantizamos la máxima calidad desde el origen hasta su mesa, siguiendo estándares internacionales de inocuidad y maduración.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex flex-col gap-5 rounded-2xl border border-[#47242a] bg-surface-dark p-8 group hover:bg-surface-dark/80 transition-all">
+<div class="w-14 h-14 flex items-center justify-center rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined text-3xl">restaurant</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-xl font-bold">Maestros Carniceros</h3>
+<p class="text-white/60 text-base leading-relaxed">Cortes precisos realizados por expertos con décadas de tradición y conocimiento anatómico.</p>
+</div>
+</div>
+<div class="flex flex-col gap-5 rounded-2xl border border-[#47242a] bg-surface-dark p-8 group hover:bg-surface-dark/80 transition-all">
+<div class="w-14 h-14 flex items-center justify-center rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined text-3xl">thermostat</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-xl font-bold">Frescura Garantizada</h3>
+<p class="text-white/60 text-base leading-relaxed">Control de temperatura riguroso y cadena de frío ininterrumpida para mantener propiedades intactas.</p>
+</div>
+</div>
+<div class="flex flex-col gap-5 rounded-2xl border border-[#47242a] bg-surface-dark p-8 group hover:bg-surface-dark/80 transition-all">
+<div class="w-14 h-14 flex items-center justify-center rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined text-3xl">verified</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-xl font-bold">Selección de Origen</h3>
+<p class="text-white/60 text-base leading-relaxed">Ganado seleccionado de las mejores regiones productoras con alimentación 100% natural.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 relative overflow-hidden">
+<div class="absolute inset-0 bg-primary/5"></div>
+<div class="max-w-[1200px] mx-auto px-6 relative z-10 text-center">
+<div class="bg-surface-dark p-12 md:p-20 rounded-[2rem] border border-white/5 shadow-2xl overflow-hidden relative">
+<div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-primary/20 blur-[100px] rounded-full"></div>
+<div class="flex flex-col items-center gap-8">
+<span class="material-symbols-outlined text-primary text-6xl">workspace_premium</span>
+<h2 class="text-white text-4xl md:text-5xl font-black max-w-2xl leading-tight">
+                                ¿Listo para elevar tu experiencia gastronómica?
+                            </h2>
+<p class="text-white/70 text-lg max-w-xl">
+                                Realiza tu pedido hoy y recibe los mejores cortes directamente en la puerta de tu hogar. Calidad premium garantizada.
+                            </p>
+<button class="flex min-w-[280px] cursor-pointer items-center justify-center rounded-xl h-16 px-10 bg-primary text-white text-lg font-bold shadow-2xl shadow-primary/40 hover:scale-105 transition-all">
+<span class="material-symbols-outlined mr-2">chat</span>
+                                Chatea con un experto
+                            </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-background-dark border-t border-white/10 pt-20 pb-10">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="flex flex-col gap-6 col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 text-white">
+<span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+<h2 class="text-xl font-bold uppercase">Carnicería Premium</h2>
+</div>
+<p class="text-white/50 text-sm leading-relaxed">
+                            Comprometidos con la excelencia y la tradición cárnica. Ofrecemos solo los mejores cortes seleccionados a mano.
+                        </p>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Enlaces</h4>
+<ul class="flex flex-col gap-4 text-white/50 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Cortes Premium</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Nuestra Historia</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Servicios Grill</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Blog Culinario</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Horarios</h4>
+<ul class="flex flex-col gap-4 text-white/50 text-sm">
+<li class="flex justify-between"><span>Lunes - Viernes:</span> <span>9:00 - 19:00</span></li>
+<li class="flex justify-between"><span>Sábado:</span> <span>9:00 - 16:00</span></li>
+<li class="flex justify-between"><span>Domingo:</span> <span>10:00 - 14:00</span></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Ubicación</h4>
+<div class="flex flex-col gap-4 text-white/50 text-sm">
+<p>Av. de los Gastrónomos 452,<br/>Ciudad Gourmet, CP 54032</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-xs text-primary">phone</span> +52 (55) 1234-5678</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-xs text-primary">mail</span> contacto@premiumcuts.com</p>
+</div>
+</div>
+</div>
+<div class="border-t border-white/5 pt-10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-white/30 text-xs">© 2024 Carnicería Premium. Todos los derechos reservados.</p>
+<div class="flex gap-6">
+<a class="text-white/30 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-white/30 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">thumb_up</span></a>
+<a class="text-white/30 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
